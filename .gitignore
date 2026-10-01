@@ -1,0 +1,3 @@
+*.json
+!index.manifest.json
+.DS_Store
