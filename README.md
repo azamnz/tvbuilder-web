@@ -1,6 +1,6 @@
 # TVBuilder-M (форк hoppa1231) — веб-версия
 
-Открыть: https://azatmn.github.io/tvbuilder-web/
+Открыть: https://azamnz.github.io/tvbuilder-web/
 
 Веб-сборка симулятора схем [TVBuilder-M](https://github.com/Andrien777/tvbuilder-m) с изменениями из форка
 [hoppa1231/tvbuilder-m](https://github.com/hoppa1231/tvbuilder-m): группы светодиодов и переключателей
